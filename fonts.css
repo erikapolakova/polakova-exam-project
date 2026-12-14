@@ -1,0 +1,18 @@
+/* fonts for every page */
+@import url("https://fonts.googleapis.com/css2?family=Bevan&family=Duru+Sans&family=Merriweather+Sans:wght@400;700&display=swap");
+
+/* large headings */
+.font-heading {
+    font-family: Bevan, serif;
+    font-weight: 400;
+}
+
+/* section and card headings */
+.font-subheading {
+    font-family: "Merriweather Sans", sans-serif;
+}
+
+/* body text */
+.font-body {
+    font-family: "Duru Sans", sans-serif;
+}

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hidden Places: tea in Košice</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="mystyle.css">
+  <script src="javascript.js" defer></script>
+</head>
+
+<body class="font-body">
+
+  <header class="wrap">
+
+    <a href="index.html">
+      <img class="logo" src="images/logo.png" alt="Hidden Places home">
+    </a>
+
+    <nav>
+      <a href="#culture">tea culture</a>
+      <a href="#places">explore places</a>
+      <a href="#about">about the project</a>
+    </nav>
+
+  </header>
+
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h1 class="font-heading">Discover tea culture in Košice</h1>
+        <p>From traditional tea houses to modern matcha drinks, discover three unique places that bring tea culture to life in Košice.</p>
+        <a class="button" href="#places">
+          explore places →
+        </a>
+      </div>
+      <img src="images/hero.jpg" alt="Woman relaxing in a tea house">
+    </section>
+
+    <section class="wrap" id="culture">
+      <h2 class="font-subheading">The culture</h2>
+      <p class="lead">Tea is more than just a drink. It is connected to traditions, different cultures, preparation methods and unique experiences. Discover the world of tea and explore what makes each cup special.</p>
+      
+      <div class="teas">
+        <article class="card">
+          <img src="images/tea-intro.jpg" alt="Friends talking over tea">
+          <h3 class="font-subheading">Introduction to tea culture</h3>
+          <p>Tea has been enjoyed around the world for centuries. Different countries and cultures have developed their own ways of preparing, serving and enjoying it.</p>
+          <button class="font-body button more" onclick="popUp(event, 'popup1')">read more</button>
+        </article>
+
+        <article class="card">
+          <img src="images/tea-traditions.jpg" alt="A cup of tea on a tea tray">
+          <h3 class="font-subheading">Tea traditions</h3>
+          <p>Every culture has its own relationship with tea. These traditions make tea a part of social life, history and cultural identity.</p>
+          <button class="font-body button more" onclick="popUp(event, 'popup2')">read more</button>
+        </article>
+
+        <article class="card">
+          <img src="images/tea-preparation.jpg" alt="Matcha being whisked in a bowl">
+          <h3 class="font-subheading">Tea preparation</h3>
+          <p>The taste of tea depends on more than just the leaves. Water temperature, steeping time and preparation methods all influence the final experience.</p>
+          <button class="font-body button more" onclick="popUp(event, 'popup3')">read more</button>
+        </article>
+
+        <article class="card">
+          <img src="images/tea-types.jpg" alt="Tea tins on a shelf">
+          <h3 class="font-subheading">Types of tea</h3>
+          <p>Discover different varieties and ways to enjoy tea, from loose-leaf tea to Japanese matcha. Each offers a different flavour, preparation method and experience.</p>
+          <button class="font-body button more" onclick="popUp(event, 'popup4')">read more</button>
+        </article>
+      </div>
+
+    </section>
+    <section class="wrap" id="places">
+      <h2 class="font-subheading">Explore places</h2>
+      <p class="lead">Three places, three different ways to experience tea culture in Košice. Discover their atmosphere, tea selection and unique character.</p>
+      
+      <div class="slider">
+        <button class="font-body arrow" onclick="changeCard(-1)" aria-label="Previous place">◀</button>
+        
+        <div class="places">
+          <article class="card place">
+            <img src="images/sorami-card.jpg" alt="Sorami">
+            <p>Discover a contemporary take on Japanese tea culture through matcha, hojicha and modern tea drinks.</p>
+            <div>
+              <h3 class="font-subheading">Sorami</h3>
+              <a class="button" href="sorami.html">visit →</a>
+            </div>
+          </article>
+
+          <article class="card place active">
+            <img src="images/card.jpg" alt="Tea house courtyard">
+            <p>Discover a tea house in the historic centre of Košice, where tea meets a distinctive historical atmosphere.</p>
+            <div>
+              <h3 class="font-subheading">Čavango</h3>
+              <a class="button" href="cavango.html">visit →</a>
+            </div>
+          </article>
+
+          <article class="card place">
+            <img src="images/dobra-card.jpg" alt="Dobrá čajovňa">
+            <p>Explore a world of loose-leaf teas, traditional preparation and tea knowledge in a specialised tea house.</p>
+            <div>
+              <h3 class="font-subheading">Dobrá čajovňa</h3>
+              <a class="button" href="dobra-cajovna.html">visit →</a>
+            </div>
+          </article>
+        </div>
+
+        <button class="font-body arrow" onclick="changeCard(1)" aria-label="Next place">▶</button>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="wrap" id="about">
+    <h2 class="font-subheading">About the project</h2>
+    <p>Hidden Places is a student project exploring tea culture in Košice. The website introduces three tea-related places and their different experiences, helping young people discover local places, learn more about tea and find useful information before visiting.<br>The project is designed for young people aged 15–21 who are curious about new places, flavours and experiences.<br>Explore. Experience. Discover.</p>
+  </footer>
+
+
+
+  <div class="popup-content card" id="popup1">
+    <button class="font-body close" onclick="closePopUps()">×</button>
+    <img src="images/tea-intro.jpg" alt="">
+    <h2 class="font-subheading">Introduction to tea culture</h2>
+    <p>New to tea? You don’t need to know anything to enjoy it. A tea house is a relaxed place to sit, talk and try something new.</p>
+    
+    <details>
+      <summary>Where it began</summary>
+      <p>Tea drinking started in China and later spread to Japan, Britain, Morocco and many other places.</p>
+    </details>
+
+    <details>
+      <summary>First visit</summary>
+      <p>If the menu feels long, tell the staff which flavours you like and ask what they recommend.</p>
+    </details>
+  </div>
+
+  <div class="popup-content card" id="popup2">
+    <button class="font-body close" onclick="closePopUps()">×</button>
+    <img src="images/tea-traditions.jpg" alt="">
+    <h2 class="font-subheading">Tea traditions</h2>
+    <p>The same plant, many different habits. In each place, tea brings people together in its own way.</p>
+    
+    <details>
+      <summary>Around the world</summary>
+      <p>China has gongfu cha, with many short infusions. Japan has a matcha ceremony. In Morocco, sweet mint tea welcomes guests.</p>
+    </details>
+
+    <details>
+      <summary>In a tea house</summary>
+      <p>Tea is often served in a pot to share, so it suits a slow afternoon with friends.</p>
+    </details>
+  </div>
+
+  <div class="popup-content card" id="popup3">
+    <button class="font-body close" onclick="closePopUps()">×</button>
+    <img src="images/tea-preparation.jpg" alt="">
+    <h2 class="font-subheading">Tea preparation</h2>
+    <p>Good tea mostly needs the right water temperature and the right time.</p>
+    
+    <details>
+      <summary>Quick guide</summary>
+      <p>Green tea: 70–80 °C for 1–3 minutes.<br>Oolong: 85–95 °C for 3–5 minutes.<br>Black tea: 90–100 °C for 3–5 minutes.</p>
+    </details>
+
+    <details>
+      <summary>Why it matters</summary>
+      <p>Water that is too hot or steeping too long can make tea bitter, especially green tea.</p>
+    </details>
+  </div>
+
+  <div class="popup-content card" id="popup4">
+    <button class="font-body close" onclick="closePopUps()">×</button>
+    <img src="images/tea-types.jpg" alt="">
+    <h2 class="font-subheading">Types of tea</h2>
+    <p>Menus can be confusing, so here are the basics.</p>
+
+    <details>
+      <summary>On the menu</summary>
+      <p>Sencha: fresh, grassy green tea.<br>Oolong: between green and black.<br>Assam: strong, malty black tea.<br>Pu-erh: earthy, fermented tea.<br>Rooibos: caffeine-free South African herbal drink.</p>
+    </details>
+
+    <details>
+      <summary>Matcha and loose leaf</summary>
+      <p>Matcha is powdered green tea whisked into water or milk. Loose-leaf tea is whole or broken leaves, brewed without a bag.</p>
+    </details>
+  </div>
+</body>
+</html>
